@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.sosrescue.app-mergeDebugResources-36:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/Users/snehagarde/.gradle/caches/9.2.1/transforms/4acd57e3412303e43ea523dc5e64f000/transformed/material3-release/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

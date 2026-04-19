@@ -1,0 +1,644 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:2:1-127:12
+INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:2:1-127:12
+INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:2:1-127:12
+INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:2:1-127:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/e0861407cbafc58a52c7e4040c61f927/transformed/play-services-location-21.3.0/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f59004ec76baa91d080a7ece17182250/transformed/play-services-base-18.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a8b116248b25243d68b50f874f25f3e2/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9148d282a1731d08dcc5db9bae79cd3f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9c4573f1eeec5324ee4079279088c485/transformed/fragment-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/256b3504cbb2f7fc82f099e907f853be/transformed/navigationevent/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/8611a093c3992be9a829a4902a8471cc/transformed/navigationevent-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/4acd57e3412303e43ea523dc5e64f000/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/snehagarde/.gradle/caches/9.2.1/transforms/2163b218e79d84232b708f5cc918c931/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/2504561477d77b6fad41f7057b9a53c0/transformed/ui-tooling-data/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/62fbdb2a1dad649eb9fa67e7efbaaf23/transformed/ui-tooling-preview/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/66602cb8028b03c6b1a177c428b24a09/transformed/ui-tooling/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.8.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/aedfd93930f8ce6e4acad9c1e3b623d1/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.8.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/6bac24371a2e465eeeb46ea7944ac6b7/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/4667a3bca7b2590ba85e0d1c40455a19/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/947ea22b3086fd57bfa5675d600b30bb/transformed/foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a5556fe5721b5af88481dcda841b119b/transformed/animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/7493e2333bdeaa6c17cc6b3a82cd8536/transformed/animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b3a5f4e5e6026e644aacda182ab47dfa/transformed/ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f255314c3ff93b4b40ac48e6fc01d87e/transformed/ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/0b047767de03b5b4befe8949e2e8b3df/transformed/ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/e090f86b2dfd1ec0ac0c60058f045548/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/fc9d1f55c4ef08e4df689312be29fc6b/transformed/ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c303428a002a5236c35997fea704acb1/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9cbb64a532f13d916b7b6340daba3fd7/transformed/ui-test-manifest-1.9.2/AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.activity:activity-ktx:1.12.4] /Users/snehagarde/.gradle/caches/9.2.1/transforms/cc97bb80b5685f856aef081c6463201c/transformed/activity-ktx-1.12.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.12.4] /Users/snehagarde/.gradle/caches/9.2.1/transforms/be38c631b4a1ce178386fbf0d9608a5e/transformed/activity-1.12.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.12.4] /Users/snehagarde/.gradle/caches/9.2.1/transforms/16c3c21e0d61aa6e7dd62a204c55d0f4/transformed/activity-compose-1.12.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/0c903df4020c7da0aa3e65d90157ab65/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9b8459d4c7e4e65b87ab2edf051fc86b/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/88c1a38da129d640d53a166fce9fa04e/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c0a73e01ff76b2ebcb244e2122fbbff3/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec4062eda8667fe6fe484fc72501aa86/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec3ec953fcd6fb666a73d9dc6adb116c/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/bd51c591b219987a2ca7872bd372fae0/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/133987c3efb88af00c96587a5e1d0626/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a3661c5fa6b0d5c1408ad407c0f8dca1/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c1d4cf6e9bcd7710b39d3206091fcd14/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/6e0e39707ae7c3a711a0cbf4bb464b5a/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b7a48cb9a3efbb9289fb5e702bbf3029/transformed/lifecycle-viewmodel/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d3235925a19f40b1596d91f494f3f4ea/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/69c66044d986d555089be4176e32b38c/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c7f4a03079709179e16c4755988d3a22/transformed/savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f73663b309f58466de8de8def6713a58/transformed/savedstate-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/baacddfda74a68bbef7bffeafd384653/transformed/runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/09bcbade86323d784cbe5df3dc926e59/transformed/runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/87a33250852ed589dafcc2681bf6daa8/transformed/lifecycle-runtime-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/efc08c0dc581dcba03d3aecf6466478d/transformed/lifecycle-runtime/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f2117488d57fbb0e4870c03c2a09e0a0/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/1ae87fde3f2374c608c78e4c4d4b3f71/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/86c9af4b44076f586ccbe826e70b8ce8/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/805affac2962b76a12c52b5c020acf81/transformed/core-ktx-1.17.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d4630a4160133c91dce1c05ccd77c8e2/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/17fb7c353d7bc3f529000906522ad810/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/0663e0b2e9a5ece0e6a81adfbf5e9b48/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ad1d77b0ad8d58409b8982ba622734e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/7e232c316054a1a93abcc45887183978/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d4a2698b907d9412b6380166211935ae/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/5a20401ee528ced7ff6fa3a0765c7ac0/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:2:1-27:12
+	package
+		INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:2:11-69
+uses-feature#android.hardware.telephony
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:5:5-90
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:20:5-22:36
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:20:5-22:36
+	android:required
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:5:63-87
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:5:19-60
+uses-feature#android.hardware.microphone
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:6:5-90
+	android:required
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:6:63-87
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:6:19-61
+uses-feature#android.hardware.location
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:7:5-90
+	android:required
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:7:63-87
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:7:19-59
+uses-feature#android.hardware.location.gps
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:8:5-91
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:17:5-19:36
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:17:5-19:36
+	android:required
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:8:64-88
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:8:19-63
+uses-permission#android.permission.SEND_SMS
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:10:5-67
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:10:22-64
+uses-permission#android.permission.CALL_PHONE
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:11:5-69
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:11:22-66
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:12:5-75
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:12:22-72
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:13:5-79
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:13:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:14:5-81
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:14:22-78
+uses-permission#android.permission.ACCESS_BACKGROUND_LOCATION
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:15:5-85
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:15:22-82
+uses-permission#android.permission.INTERNET
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:16:5-67
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:16:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:17:5-79
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:17:22-76
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:18:5-77
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:18:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_LOCATION
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:19:5-86
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:19:22-83
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:20:5-87
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:20:22-84
+uses-permission#android.permission.READ_CONTACTS
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:21:5-72
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:21:22-69
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:22:5-71
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:22:22-68
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:23:22-65
+uses-permission#android.permission.VIBRATE
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:24:5-66
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:24:22-63
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:25:22-78
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:26:22-74
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:27:5-79
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:27:22-76
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:29:5-78
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:29:22-75
+uses-permission#android.permission.USE_FULL_SCREEN_INTENT
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:31:5-81
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:31:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:33:5-88
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:33:22-85
+application
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:35:5-125:19
+INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:35:5-125:19
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/e0861407cbafc58a52c7e4040c61f927/transformed/play-services-location-21.3.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/e0861407cbafc58a52c7e4040c61f927/transformed/play-services-location-21.3.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f59004ec76baa91d080a7ece17182250/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f59004ec76baa91d080a7ece17182250/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a8b116248b25243d68b50f874f25f3e2/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a8b116248b25243d68b50f874f25f3e2/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9148d282a1731d08dcc5db9bae79cd3f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9148d282a1731d08dcc5db9bae79cd3f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/66602cb8028b03c6b1a177c428b24a09/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/66602cb8028b03c6b1a177c428b24a09/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9cbb64a532f13d916b7b6340daba3fd7/transformed/ui-test-manifest-1.9.2/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9cbb64a532f13d916b7b6340daba3fd7/transformed/ui-test-manifest-1.9.2/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec3ec953fcd6fb666a73d9dc6adb116c/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec3ec953fcd6fb666a73d9dc6adb116c/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ad1d77b0ad8d58409b8982ba622734e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ad1d77b0ad8d58409b8982ba622734e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d4a2698b907d9412b6380166211935ae/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d4a2698b907d9412b6380166211935ae/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:40:9-35
+	android:label
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:38:9-35
+	android:roundIcon
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:39:9-54
+	android:icon
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:37:9-43
+	android:allowBackup
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:36:9-35
+	android:theme
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:42:9-47
+	android:usesCleartextTraffic
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:41:9-44
+activity#com.example.sosrescue.MainActivity
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:44:9-54:20
+	android:label
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:48:13-39
+	android:exported
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:47:13-36
+	android:showOnLockScreen
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:46:13-44
+	android:theme
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:49:13-51
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:45:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:50:13-53:29
+action#android.intent.action.MAIN
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:51:17-69
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:51:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:52:17-77
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:52:27-74
+service#com.example.sosrescue.LiveTrackingService
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:56:9-60:65
+	android:enabled
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:58:13-35
+	android:exported
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:59:13-37
+	android:foregroundServiceType
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:60:13-62
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:57:13-48
+activity#com.example.sosrescue.CallActivity
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:63:9-70:69
+	android:turnScreenOn
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:67:13-40
+	android:excludeFromRecents
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:69:13-46
+	android:launchMode
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:68:13-42
+	android:exported
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:65:13-37
+	android:showOnLockScreen
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:66:13-44
+	android:theme
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:70:13-66
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:64:13-41
+service#com.example.sosrescue.SosAccessibilityService
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:73:9-84:19
+	android:label
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:76:13-59
+	android:exported
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:75:13-36
+	android:permission
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:77:13-79
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:74:13-52
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:78:13-80:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:79:17-92
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:79:25-89
+meta-data#android.accessibilityservice
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:81:13-83:69
+	android:resource
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:83:17-66
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:82:17-60
+service#com.example.sosrescue.WatchdogService
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:87:9-92:56
+	android:enabled
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:89:13-35
+	android:exported
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:90:13-37
+	android:stopWithTask
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:91:13-41
+	android:foregroundServiceType
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:92:13-53
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:88:13-44
+service#com.example.sosrescue.MedicalIdLockScreenService
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:95:9-100:44
+	android:enabled
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:97:13-35
+	android:exported
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:98:13-37
+	android:stopWithTask
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:100:13-41
+	android:foregroundServiceType
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:99:13-53
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:96:13-55
+service#com.example.sosrescue.ShakeService
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:103:9-107:56
+	android:enabled
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:105:13-35
+	android:exported
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:106:13-37
+	android:foregroundServiceType
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:107:13-53
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:104:13-41
+receiver#com.example.sosrescue.KeepAliveReceiver
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:111:9-123:20
+	android:enabled
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:113:13-35
+	android:exported
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:114:13-36
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:112:13-46
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED+action:name:android.intent.action.QUICKBOOT_POWERON+action:name:android.intent.action.USER_UNLOCKED+action:name:com.example.sosrescue.KEEPALIVE+action:name:com.htc.intent.action.QUICKBOOT_POWERON
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:115:13-122:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:116:17-79
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:116:25-76
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:117:17-84
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:117:25-81
+action#android.intent.action.USER_UNLOCKED
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:118:17-78
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:118:25-75
+action#android.intent.action.QUICKBOOT_POWERON
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:119:17-82
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:119:25-79
+action#com.htc.intent.action.QUICKBOOT_POWERON
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:120:17-82
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:120:25-79
+action#com.example.sosrescue.KEEPALIVE
+ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:121:17-74
+	android:name
+		ADDED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml:121:25-71
+uses-sdk
+INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml
+INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/e0861407cbafc58a52c7e4040c61f927/transformed/play-services-location-21.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/e0861407cbafc58a52c7e4040c61f927/transformed/play-services-location-21.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f59004ec76baa91d080a7ece17182250/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f59004ec76baa91d080a7ece17182250/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a8b116248b25243d68b50f874f25f3e2/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a8b116248b25243d68b50f874f25f3e2/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9148d282a1731d08dcc5db9bae79cd3f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9148d282a1731d08dcc5db9bae79cd3f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9c4573f1eeec5324ee4079279088c485/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9c4573f1eeec5324ee4079279088c485/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/256b3504cbb2f7fc82f099e907f853be/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/256b3504cbb2f7fc82f099e907f853be/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/8611a093c3992be9a829a4902a8471cc/transformed/navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/8611a093c3992be9a829a4902a8471cc/transformed/navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/4acd57e3412303e43ea523dc5e64f000/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/4acd57e3412303e43ea523dc5e64f000/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/snehagarde/.gradle/caches/9.2.1/transforms/2163b218e79d84232b708f5cc918c931/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/snehagarde/.gradle/caches/9.2.1/transforms/2163b218e79d84232b708f5cc918c931/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/2504561477d77b6fad41f7057b9a53c0/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/2504561477d77b6fad41f7057b9a53c0/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/62fbdb2a1dad649eb9fa67e7efbaaf23/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/62fbdb2a1dad649eb9fa67e7efbaaf23/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/66602cb8028b03c6b1a177c428b24a09/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/66602cb8028b03c6b1a177c428b24a09/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.8.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/aedfd93930f8ce6e4acad9c1e3b623d1/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.8.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/aedfd93930f8ce6e4acad9c1e3b623d1/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/6bac24371a2e465eeeb46ea7944ac6b7/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/6bac24371a2e465eeeb46ea7944ac6b7/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/4667a3bca7b2590ba85e0d1c40455a19/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/4667a3bca7b2590ba85e0d1c40455a19/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/947ea22b3086fd57bfa5675d600b30bb/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/947ea22b3086fd57bfa5675d600b30bb/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a5556fe5721b5af88481dcda841b119b/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a5556fe5721b5af88481dcda841b119b/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/7493e2333bdeaa6c17cc6b3a82cd8536/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/7493e2333bdeaa6c17cc6b3a82cd8536/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b3a5f4e5e6026e644aacda182ab47dfa/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b3a5f4e5e6026e644aacda182ab47dfa/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f255314c3ff93b4b40ac48e6fc01d87e/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f255314c3ff93b4b40ac48e6fc01d87e/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/0b047767de03b5b4befe8949e2e8b3df/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/0b047767de03b5b4befe8949e2e8b3df/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/e090f86b2dfd1ec0ac0c60058f045548/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/e090f86b2dfd1ec0ac0c60058f045548/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/fc9d1f55c4ef08e4df689312be29fc6b/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/fc9d1f55c4ef08e4df689312be29fc6b/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c303428a002a5236c35997fea704acb1/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c303428a002a5236c35997fea704acb1/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9cbb64a532f13d916b7b6340daba3fd7/transformed/ui-test-manifest-1.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9cbb64a532f13d916b7b6340daba3fd7/transformed/ui-test-manifest-1.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.12.4] /Users/snehagarde/.gradle/caches/9.2.1/transforms/cc97bb80b5685f856aef081c6463201c/transformed/activity-ktx-1.12.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.12.4] /Users/snehagarde/.gradle/caches/9.2.1/transforms/cc97bb80b5685f856aef081c6463201c/transformed/activity-ktx-1.12.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.12.4] /Users/snehagarde/.gradle/caches/9.2.1/transforms/be38c631b4a1ce178386fbf0d9608a5e/transformed/activity-1.12.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.12.4] /Users/snehagarde/.gradle/caches/9.2.1/transforms/be38c631b4a1ce178386fbf0d9608a5e/transformed/activity-1.12.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.12.4] /Users/snehagarde/.gradle/caches/9.2.1/transforms/16c3c21e0d61aa6e7dd62a204c55d0f4/transformed/activity-compose-1.12.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.12.4] /Users/snehagarde/.gradle/caches/9.2.1/transforms/16c3c21e0d61aa6e7dd62a204c55d0f4/transformed/activity-compose-1.12.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/0c903df4020c7da0aa3e65d90157ab65/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/0c903df4020c7da0aa3e65d90157ab65/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9b8459d4c7e4e65b87ab2edf051fc86b/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9b8459d4c7e4e65b87ab2edf051fc86b/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/88c1a38da129d640d53a166fce9fa04e/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/88c1a38da129d640d53a166fce9fa04e/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c0a73e01ff76b2ebcb244e2122fbbff3/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c0a73e01ff76b2ebcb244e2122fbbff3/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec4062eda8667fe6fe484fc72501aa86/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec4062eda8667fe6fe484fc72501aa86/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec3ec953fcd6fb666a73d9dc6adb116c/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec3ec953fcd6fb666a73d9dc6adb116c/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/bd51c591b219987a2ca7872bd372fae0/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/bd51c591b219987a2ca7872bd372fae0/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/133987c3efb88af00c96587a5e1d0626/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/133987c3efb88af00c96587a5e1d0626/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a3661c5fa6b0d5c1408ad407c0f8dca1/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/a3661c5fa6b0d5c1408ad407c0f8dca1/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c1d4cf6e9bcd7710b39d3206091fcd14/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c1d4cf6e9bcd7710b39d3206091fcd14/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/6e0e39707ae7c3a711a0cbf4bb464b5a/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/6e0e39707ae7c3a711a0cbf4bb464b5a/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b7a48cb9a3efbb9289fb5e702bbf3029/transformed/lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b7a48cb9a3efbb9289fb5e702bbf3029/transformed/lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d3235925a19f40b1596d91f494f3f4ea/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d3235925a19f40b1596d91f494f3f4ea/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/69c66044d986d555089be4176e32b38c/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/69c66044d986d555089be4176e32b38c/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c7f4a03079709179e16c4755988d3a22/transformed/savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/c7f4a03079709179e16c4755988d3a22/transformed/savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f73663b309f58466de8de8def6713a58/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f73663b309f58466de8de8def6713a58/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/baacddfda74a68bbef7bffeafd384653/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/baacddfda74a68bbef7bffeafd384653/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/09bcbade86323d784cbe5df3dc926e59/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/09bcbade86323d784cbe5df3dc926e59/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/87a33250852ed589dafcc2681bf6daa8/transformed/lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/87a33250852ed589dafcc2681bf6daa8/transformed/lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/efc08c0dc581dcba03d3aecf6466478d/transformed/lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/efc08c0dc581dcba03d3aecf6466478d/transformed/lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f2117488d57fbb0e4870c03c2a09e0a0/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f2117488d57fbb0e4870c03c2a09e0a0/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/1ae87fde3f2374c608c78e4c4d4b3f71/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/1ae87fde3f2374c608c78e4c4d4b3f71/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/86c9af4b44076f586ccbe826e70b8ce8/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/86c9af4b44076f586ccbe826e70b8ce8/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/805affac2962b76a12c52b5c020acf81/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/805affac2962b76a12c52b5c020acf81/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d4630a4160133c91dce1c05ccd77c8e2/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d4630a4160133c91dce1c05ccd77c8e2/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/17fb7c353d7bc3f529000906522ad810/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/17fb7c353d7bc3f529000906522ad810/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/0663e0b2e9a5ece0e6a81adfbf5e9b48/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/0663e0b2e9a5ece0e6a81adfbf5e9b48/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ad1d77b0ad8d58409b8982ba622734e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ad1d77b0ad8d58409b8982ba622734e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/7e232c316054a1a93abcc45887183978/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/7e232c316054a1a93abcc45887183978/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d4a2698b907d9412b6380166211935ae/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/d4a2698b907d9412b6380166211935ae/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/5a20401ee528ced7ff6fa3a0765c7ac0/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/5a20401ee528ced7ff6fa3a0765c7ac0/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:5:5-7:41
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:5:5-7:41
+	android:targetSdkVersion
+		INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/snehagarde/Downloads/SOS_Rescue_Fixed/app/src/main/AndroidManifest.xml
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f59004ec76baa91d080a7ece17182250/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f59004ec76baa91d080a7ece17182250/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f59004ec76baa91d080a7ece17182250/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/f59004ec76baa91d080a7ece17182250/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9148d282a1731d08dcc5db9bae79cd3f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9148d282a1731d08dcc5db9bae79cd3f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9148d282a1731d08dcc5db9bae79cd3f/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/66602cb8028b03c6b1a177c428b24a09/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/66602cb8028b03c6b1a177c428b24a09/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/66602cb8028b03c6b1a177c428b24a09/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9cbb64a532f13d916b7b6340daba3fd7/transformed/ui-test-manifest-1.9.2/AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9cbb64a532f13d916b7b6340daba3fd7/transformed/ui-test-manifest-1.9.2/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9cbb64a532f13d916b7b6340daba3fd7/transformed/ui-test-manifest-1.9.2/AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] /Users/snehagarde/.gradle/caches/9.2.1/transforms/9cbb64a532f13d916b7b6340daba3fd7/transformed/ui-test-manifest-1.9.2/AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec3ec953fcd6fb666a73d9dc6adb116c/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec3ec953fcd6fb666a73d9dc6adb116c/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ad1d77b0ad8d58409b8982ba622734e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ad1d77b0ad8d58409b8982ba622734e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/b4c0b3f2b5069c71c333d46d1e0748a0/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+permission#com.example.sosrescue.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.sosrescue.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/54bb9b703534cb705a128bb886b6d1fd/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec3ec953fcd6fb666a73d9dc6adb116c/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec3ec953fcd6fb666a73d9dc6adb116c/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/ec3ec953fcd6fb666a73d9dc6adb116c/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/snehagarde/.gradle/caches/9.2.1/transforms/df102855cf44d455a8cef3d56556b092/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+supports-screens
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:9:5-12:40
+	android:largeScreens
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:11:9-36
+	android:normalScreens
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:12:9-37
+	android:anyDensity
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:10:9-34
+uses-feature#android.hardware.location.network
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:14:5-16:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:16:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:15:9-57
+uses-feature#android.hardware.wifi
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:23:5-25:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:25:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] /Users/snehagarde/.gradle/caches/9.2.1/transforms/189344564718862f09b9b69a93f3424e/transformed/osmdroid-android-6.1.18/AndroidManifest.xml:24:9-45
