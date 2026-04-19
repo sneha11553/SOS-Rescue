@@ -58,12 +58,6 @@ To function reliably in a crisis, SOS Rescue requires the following Android perm
 
 ---
 
-## 📷 Screenshots
-
-> *(Add your application screenshots here to showcase the UI)*
-
----
-
 ## 📌 Future Improvements
 
 - ☁️ **Cloud Backup:** Secure syncing of SOS event history.
